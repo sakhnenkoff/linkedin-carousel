@@ -1,0 +1,29 @@
+<!-- Block definitions (used by skill to build optional blocks): -->
+<!-- EYEBROW_BLOCK: <div class="s-eyebrow">{{EYEBROW}}</div> -->
+<!-- HEADLINE_SECONDARY_BLOCK: <br><span>{{HEADLINE_SECONDARY}}</span> -->
+<!-- BODY_BLOCK: <div class="s-rule"></div><div class="s-body">{{BODY}}</div> -->
+<!-- EMPHASIS_BLOCK: <div class="s-emphasis"><span>{{EMPHASIS}}</span></div> -->
+<!-- THEME_EXPORT_BG: #ffffff -->
+
+<div class="slide-container">
+  <div class="slide-label">{{SLIDE_NUM}} / {{SLIDE_TOTAL}}</div>
+  <div class="slide" id="slide-{{SLIDE_NUM}}">
+    <div class="slide-inner">
+      <div class="s-top">
+        {{EYEBROW_BLOCK}}
+        <div class="s-num">{{SLIDE_NUM}} / {{SLIDE_TOTAL}}</div>
+      </div>
+      <div class="s-hero">
+        <div class="{{HEADLINE_CLASS}}">
+          {{HEADLINE}}{{HEADLINE_SECONDARY_BLOCK}}
+        </div>
+        {{BODY_BLOCK}}
+        {{EMPHASIS_BLOCK}}
+      </div>
+      <div class="s-bottom">
+        {{PAGINATION_DOTS}}
+        <span class="s-bottom-name">{{AUTHOR_NAME}}</span>
+      </div>
+    </div>
+  </div>
+</div>
